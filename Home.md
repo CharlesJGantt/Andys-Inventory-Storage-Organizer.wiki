@@ -4,7 +4,7 @@
 
 Sort, restack, pin, and recall personal inventories and supported vanilla storage in Minecraft Bedrock with one crafted Organizer Wand.
 
-**Current release:** 0.1.5  
+**Current release:** 0.1.6  
 **Minecraft Bedrock:** 26.30 or newer  
 **Experiments:** Not required  
 **Required dependencies:** None

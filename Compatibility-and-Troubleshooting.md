@@ -38,11 +38,15 @@ Uses separate identifiers. Organize a campsite's vanilla storage only when it is
 
 ### Wand recipe missing
 
-Obtain Charcoal, use a Crafting Table, and arrange Charcoal above two Sticks. Verify Organizer 0.1.5 and inspect recipe errors in the Creator Content Log.
+Obtain Charcoal, use a Crafting Table, and arrange Charcoal above two Sticks. Verify Organizer 0.1.6 and inspect recipe errors in the Creator Content Log.
 
 ### Menu does not open
 
 Use the custom Organizer Wand, crouch, close other forms/chat, and try again. A renamed stick is not the wand.
+
+### Storage settings open the personal menu
+
+Update both linked packs to Organizer 0.1.6 or newer and remove any obsolete duplicate packs under Settings → Storage. Crouch-use the wand on the container, choose Storage Settings, set the toggle/dropdown, and press Save Storage Settings. The confirmation and returned Storage Organizer screen must show the saved values.
 
 ### Hotbar items shift into a gap
 

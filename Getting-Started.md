@@ -3,7 +3,7 @@
 ## Requirements
 
 - Minecraft Bedrock 26.30 or newer
-- Organizer Behavior and Resource Packs version 0.1.5
+- Organizer Behavior and Resource Packs version 0.1.6
 - No cheats or experimental gameplay toggles
 - No required companion add-on
 
@@ -12,12 +12,12 @@ Standard graphics and Vibrant Visuals are supported. Public achievement eligibil
 ## Install on Windows or mobile
 
 1. Back up the world.
-2. Open `Andys_Inventory_Storage_Organizer_0.1.5.mcaddon` with Minecraft.
+2. Open `Andys_Inventory_Storage_Organizer_0.1.6.mcaddon` with Minecraft.
 3. Wait for a successful import or update message.
 4. Edit the target world.
 5. Activate **Andy's Inventory & Storage Organizer** under Behavior Packs.
 6. Confirm the linked Resource Pack also activates.
-7. Confirm both packs show version 0.1.5.
+7. Confirm both packs show version 0.1.6.
 8. Enter the world.
 
 For console use, import and configure the world on Windows or mobile, upload the prepared world to a Realm, then join from the console.
@@ -42,16 +42,17 @@ Hold the Organizer Wand, crouch, and use it while aiming into open air. The menu
 - Always Organize state
 - Organize Now
 - Restack Only
-- Sorting Rule
-- Hotbar Mode
-- Compact Hotbar
+- Personal Settings, with toggles and dropdowns for Always Organize, Sorting Rule, Hotbar Behavior, Compact Hotbar, and Diagnostics
 - Layouts & Pins
 - Undo Last Sort
-- Diagnostics
+
+One-shot operations remain ordinary buttons. Settings are changed in a form with **Save Personal Settings**; cancelling changes nothing, while saving displays a confirmation and the stored values on the returned status screen.
 
 ## Open storage settings
 
 Hold the Organizer Wand, crouch, and use it directly on a supported storage block. Each container coordinate has independent settings.
+
+Choose **Storage Settings** to set Sort on Close with a toggle and Sorting Rule with a dropdown. Press **Save Storage Settings** to apply them; the confirmation and returned status screen show what was stored.
 
 ## Recommended first configuration
 

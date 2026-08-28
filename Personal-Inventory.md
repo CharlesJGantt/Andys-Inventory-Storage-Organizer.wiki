@@ -37,7 +37,7 @@ Separate and off by default. It affects only Sort mode.
 
 ## Individual pins
 
-Open Layouts & Pins → Edit Individual Pins. Every personal slot can be pinned.
+Open Layouts & Pins → Edit Slot Pins. Every personal slot can be pinned. Set all desired toggles, then choose **Save Personal Pins**; cancelling leaves the existing pins unchanged.
 
 - Occupied pin: current stack stays in that position.
 - Empty pin: position remains empty.
@@ -55,7 +55,7 @@ To apply one:
 
 Layouts move only matching items already in the inventory. Matching uses item identifier and custom name, so several otherwise matching enchanted or component-bearing copies may not be individually distinguishable.
 
-Clear Active Layout to restore ordinary restacking and free sorting.
+Choose **None** in Select Active Layout and save to restore ordinary restacking and free sorting.
 
 ## Undo Last Sort
 

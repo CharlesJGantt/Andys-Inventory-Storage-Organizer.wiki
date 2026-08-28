@@ -28,11 +28,13 @@ Because Quick Stack changes amounts across two inventories, it does not create a
 
 Off by default and configured separately for each container coordinate. When enabled, closing that container schedules one organization pass.
 
+Open **Storage Settings**, use the Sort on Close toggle and Sorting Rule dropdown, then choose **Save Storage Settings**. The confirmation and returned Storage Organizer status show the saved values. Cancelling makes no changes.
+
 If Sort on Close appears inactive, test Organize Now on the same block. Its action-bar response can reveal an adjacent hopper, coordinate lock, unsupported block, or unloaded state.
 
 ## Pins and layouts
 
-Every exposed storage position can be pinned, including empty positions. Each container coordinate can save up to five named layouts.
+Every exposed storage position can be pinned, including empty positions. Open **Edit Slot Pins**, set the toggles, and choose **Save Storage Pins**. Each container coordinate can save up to five named layouts; **Select Active Layout** uses a dropdown with a **None** option.
 
 Non-empty layout positions become targets; empty saved positions remain sortable. Layouts do not create or retrieve missing supplies. Matching uses item identifier and custom name.
 
